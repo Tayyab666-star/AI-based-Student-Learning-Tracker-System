@@ -1,0 +1,6 @@
+{
+  "name": "AI Automation Mastery Tracker",
+  "description": "A 30-day learning tracker and non-technical to technical career transition hub for the 27.5-hour AI Automation course, featuring plain-English guides, JSON practice, portfolio builder, and instructor coaching mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
